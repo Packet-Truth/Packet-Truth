@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Shantanu Sharma | Packet-Truth 🛡️
 
 ### Senior Network Engineer | SD-WAN | Azure | AWS | Hybrid WAN
